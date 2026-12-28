@@ -1,0 +1,18 @@
+{
+  "chat.disableAIFeatures": true,
+  "github.copilot.enable": { "*": false },
+  "errorLens.enabled": false,
+  "problems.visibility": false,
+  "[python]": {
+    "editor.inlineSuggest.enabled": false,
+    "editor.quickSuggestions": { "other": "off", "comments": "off", "strings": "off" },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.snippetSuggestions": "none",
+    "editor.tabCompletion": "off",
+    "editor.parameterHints.enabled": false,
+    "editor.lightbulb.enabled": "off",
+    "editor.formatOnType": false,
+    "editor.formatOnSave": false
+  }
+}
