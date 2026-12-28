@@ -1,1 +1,2 @@
 print("Ali")
+print("Adel")
